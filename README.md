@@ -37,7 +37,7 @@ This project demonstrates a simple AND gate implemented in Verilog, along with i
 
 ## Author
 
-- Your Name
+- Sanskaar
 
 ---
 Feel free to modify this README to add more details or instructions as needed.
